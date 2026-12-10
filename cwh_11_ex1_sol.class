@@ -1,0 +1,24 @@
+// Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
+import java.util.Scanner;
+
+public class cwh_11_ex1_sol {
+   public cwh_11_ex1_sol() {
+   }
+
+   public static void main(String[] var0) {
+      Scanner var1 = new Scanner(System.in);
+      System.out.println("Enter your Physics marks:");
+      int var2 = var1.nextInt();
+      System.out.println("Enter your English marks:");
+      int var3 = var1.nextInt();
+      System.out.println("Enter your Chemistry marks:");
+      int var4 = var1.nextInt();
+      System.out.println("Enter your Mathematics marks:");
+      int var5 = var1.nextInt();
+      System.out.println("Enter your Computer Science marks:");
+      int var6 = var1.nextInt();
+      float var7 = (float)(var2 + var3 + var4 + var5 + var6) / 500.0F * 100.0F;
+      System.out.println("percentage:");
+      System.out.println(var7);
+   }
+}
